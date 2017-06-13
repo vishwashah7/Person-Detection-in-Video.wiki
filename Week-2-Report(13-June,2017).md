@@ -8,10 +8,10 @@ Goal of the week-
 
 Summary of learning for the week-
 
-* Learning basics of python(Platfrom(Anaconda v3.6) and Sublime Text 3 Editor).
-* Started a course on Udacity on Introduction to Computer Vision by Georgia Tech.
+* Learnt basics of python(Platfrom(Anaconda v3.6) and Sublime Text 3 Editor) like displaying, cropping of images etc.
 * Learnt about the various attributes of motion segmentation like Dense/Feature Based,Spatial Continuity, Temporary Stopping etc. 
 * Read about the division criteria of certain motion segmentation algorithms and some of its examples (OF, PF,EM, Factorization etc.)
+* Started a course on Udacity on Introduction to Computer Vision by Georgia Tech.
 
 Problems faced during the week-
 
